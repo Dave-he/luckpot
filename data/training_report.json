@@ -7,7 +7,7 @@
     "models": {
       "xgboost": {
         "success": true,
-        "elapsed": 1.66,
+        "elapsed": 1.64,
         "metrics": {
           "red_mse": 11.151,
           "red_mae": 2.594,
@@ -18,7 +18,7 @@
       },
       "mlp": {
         "success": true,
-        "elapsed": 47.94,
+        "elapsed": 49.33,
         "metrics": {
           "red_acc_mean": 0.117,
           "red_acc_per_pos": [
@@ -35,7 +35,7 @@
       },
       "random_forest": {
         "success": true,
-        "elapsed": 2.61,
+        "elapsed": 2.55,
         "metrics": {
           "red_acc_mean": 0.5142,
           "blue_acc_mean": 0.8207
@@ -52,7 +52,7 @@
       },
       "naive_bayes": {
         "success": true,
-        "elapsed": 0.18,
+        "elapsed": 0.19,
         "metrics": {},
         "samples": 5104
       },
@@ -141,7 +141,7 @@
       },
       "lstm": {
         "success": true,
-        "elapsed": 9.07,
+        "elapsed": 9.2,
         "metrics": {
           "final_loss": 5.8614
         },
@@ -152,44 +152,44 @@
   {
     "lottery": "dlt",
     "name": "大乐透",
-    "history_count": 2954,
-    "latest_issue": "26136",
+    "history_count": 2955,
+    "latest_issue": "26137",
     "models": {
       "xgboost": {
         "success": true,
-        "elapsed": 1.2,
+        "elapsed": 1.22,
         "metrics": {
-          "red_mse": 16.1467,
-          "red_mae": 3.2358,
-          "blue_mse": 3.6329,
-          "blue_mae": 1.5806
+          "red_mse": 16.1379,
+          "red_mae": 3.2287,
+          "blue_mse": 3.6616,
+          "blue_mae": 1.5856
         },
-        "samples": 2934
+        "samples": 2935
       },
       "mlp": {
         "success": true,
-        "elapsed": 24.44,
+        "elapsed": 25.58,
         "metrics": {
-          "red_acc_mean": 0.1063,
+          "red_acc_mean": 0.1062,
           "red_acc_per_pos": [
-            0.1589,
-            0.0755,
-            0.065,
-            0.0759,
-            0.1562
+            0.1592,
+            0.0748,
+            0.0646,
+            0.0762,
+            0.1561
           ],
-          "blue_acc_mean": 0.1666
+          "blue_acc_mean": 0.1667
         },
-        "samples": 2939
+        "samples": 2940
       },
       "random_forest": {
         "success": true,
-        "elapsed": 1.84,
+        "elapsed": 1.85,
         "metrics": {
-          "red_acc_mean": 0.5372,
-          "blue_acc_mean": 0.8661
+          "red_acc_mean": 0.5312,
+          "blue_acc_mean": 0.8634
         },
-        "samples": 2939
+        "samples": 2940
       },
       "markov": {
         "success": true,
@@ -197,13 +197,13 @@
         "metrics": {
           "avg_diag_prob": 0.0339
         },
-        "samples": 2954
+        "samples": 2955
       },
       "naive_bayes": {
         "success": true,
         "elapsed": 0.12,
         "metrics": {},
-        "samples": 2944
+        "samples": 2945
       },
       "monte_carlo": {
         "success": true,
@@ -215,35 +215,35 @@
       },
       "kmeans": {
         "success": true,
-        "elapsed": 0.06,
+        "elapsed": 0.07,
         "metrics": {
           "n_clusters": 8,
           "cluster_sizes": [
-            317,
-            417,
-            441,
-            380,
-            333,
-            442,
-            251,
-            373
+            420,
+            463,
+            306,
+            453,
+            239,
+            301,
+            389,
+            384
           ]
         },
-        "samples": 2954
+        "samples": 2955
       },
       "recency_weighted": {
         "success": true,
         "elapsed": 0.0,
         "metrics": {
-          "red_max_prob": 0.3115,
+          "red_max_prob": 0.355,
           "red_top5": [
-            24,
             1,
+            24,
+            17,
             11,
-            2,
-            17
+            2
           ],
-          "blue_max_prob": 0.2917
+          "blue_max_prob": 0.2775
         },
         "samples": 0
       },
@@ -270,26 +270,26 @@
       },
       "moe": {
         "success": true,
-        "elapsed": 0.52,
+        "elapsed": 0.59,
         "metrics": {
           "expert_weights": {
-            "hot": 0.1138,
-            "cold": 0.0281,
-            "balanced": 0.0624,
-            "markov_like": 0.3777,
-            "recency_weighted": 0.0511,
-            "triggers_followers": 0.2532,
-            "ghost_variances": 0.1138
+            "hot": 0.198,
+            "cold": 0.0488,
+            "balanced": 0.1621,
+            "markov_like": 0.198,
+            "recency_weighted": 0.1621,
+            "triggers_followers": 0.198,
+            "ghost_variances": 0.0327
           },
-          "top_expert": "markov_like"
+          "top_expert": "hot"
         },
         "samples": 0
       },
       "lstm": {
         "success": true,
-        "elapsed": 9.08,
+        "elapsed": 9.13,
         "metrics": {
-          "final_loss": 4.13
+          "final_loss": 4.0697
         },
         "samples": 490
       }
@@ -298,63 +298,63 @@
   {
     "lottery": "fc3d",
     "name": "福彩3D",
-    "history_count": 4824,
-    "latest_issue": "2026319",
+    "history_count": 4825,
+    "latest_issue": "2026320",
     "models": {
       "xgboost": {
         "success": true,
         "elapsed": 0.42,
         "metrics": {
-          "red_mse": 5.511,
-          "red_mae": 2.0184
+          "red_mse": 5.4956,
+          "red_mae": 2.018
         },
-        "samples": 4804
+        "samples": 4805
       }
     }
   },
   {
     "lottery": "qlc",
     "name": "七乐彩",
-    "history_count": 2596,
-    "latest_issue": "26137",
+    "history_count": 2597,
+    "latest_issue": "26138",
     "models": {
       "xgboost": {
         "success": true,
-        "elapsed": 1.36,
+        "elapsed": 1.38,
         "metrics": {
-          "red_mse": 6.157,
-          "red_mae": 1.9606,
-          "blue_mse": 27.4308,
-          "blue_mae": 4.3835
+          "red_mse": 6.1597,
+          "red_mae": 1.9597,
+          "blue_mse": 27.71,
+          "blue_mae": 4.4198
         },
-        "samples": 2576
+        "samples": 2577
       },
       "mlp": {
         "success": true,
-        "elapsed": 28.59,
+        "elapsed": 30.03,
         "metrics": {
           "red_acc_mean": 0.1556,
           "red_acc_per_pos": [
-            0.2375,
-            0.1468,
-            0.1116,
-            0.0992,
+            0.237,
+            0.1464,
+            0.1119,
+            0.0991,
             0.1127,
-            0.1391,
-            0.2425
+            0.1398,
+            0.2421
           ],
-          "blue_acc_mean": 0.0449
+          "blue_acc_mean": 0.0445
         },
-        "samples": 2581
+        "samples": 2582
       },
       "random_forest": {
         "success": true,
-        "elapsed": 1.99,
+        "elapsed": 2.08,
         "metrics": {
-          "red_acc_mean": 0.6535,
-          "blue_acc_mean": 0.84
+          "red_acc_mean": 0.6533,
+          "blue_acc_mean": 0.818
         },
-        "samples": 2581
+        "samples": 2582
       },
       "markov": {
         "success": true,
@@ -362,13 +362,13 @@
         "metrics": {
           "avg_diag_prob": 0.1642
         },
-        "samples": 2596
+        "samples": 2597
       },
       "naive_bayes": {
         "success": true,
-        "elapsed": 0.14,
+        "elapsed": 0.15,
         "metrics": {},
-        "samples": 2586
+        "samples": 2587
       },
       "monte_carlo": {
         "success": true,
@@ -380,41 +380,41 @@
       },
       "kmeans": {
         "success": true,
-        "elapsed": 0.09,
+        "elapsed": 0.08,
         "metrics": {
           "n_clusters": 8,
           "cluster_sizes": [
-            360,
-            310,
-            265,
-            411,
-            305,
-            277,
-            322,
-            346
+            286,
+            448,
+            462,
+            295,
+            333,
+            256,
+            271,
+            246
           ]
         },
-        "samples": 2596
+        "samples": 2597
       },
       "recency_weighted": {
         "success": true,
         "elapsed": 0.0,
         "metrics": {
-          "red_max_prob": 0.4159,
+          "red_max_prob": 0.3956,
           "red_top5": [
             2,
-            26,
-            7,
-            4,
-            8
+            11,
+            21,
+            5,
+            7
           ],
-          "blue_max_prob": 0.1181
+          "blue_max_prob": 0.1123
         },
         "samples": 0
       },
       "triggers_followers": {
         "success": true,
-        "elapsed": 0.08,
+        "elapsed": 0.09,
         "metrics": {
           "red_avg_trigger_prob": 0.2323,
           "red_max_trigger_prob": 0.3961,
@@ -426,10 +426,8 @@
         "success": true,
         "elapsed": 0.01,
         "metrics": {
-          "red_ghost_count": 1,
-          "red_ghost_numbers": [
-            3
-          ],
+          "red_ghost_count": 0,
+          "red_ghost_numbers": [],
           "red_hot_count": 0,
           "red_hot_numbers": []
         },
@@ -437,16 +435,16 @@
       },
       "moe": {
         "success": true,
-        "elapsed": 0.68,
+        "elapsed": 0.71,
         "metrics": {
           "expert_weights": {
-            "hot": 0.0149,
-            "cold": 0.0013,
-            "balanced": 0.0063,
-            "markov_like": 0.7042,
-            "recency_weighted": 0.0129,
-            "triggers_followers": 0.2591,
-            "ghost_variances": 0.0013
+            "hot": 0.0026,
+            "cold": 0.0002,
+            "balanced": 0.0015,
+            "markov_like": 0.923,
+            "recency_weighted": 0.002,
+            "triggers_followers": 0.0705,
+            "ghost_variances": 0.0002
           },
           "top_expert": "markov_like"
         },
@@ -454,9 +452,9 @@
       },
       "lstm": {
         "success": true,
-        "elapsed": 9.28,
+        "elapsed": 9.45,
         "metrics": {
-          "final_loss": 4.3064
+          "final_loss": 4.3441
         },
         "samples": 490
       }
@@ -470,7 +468,7 @@
     "models": {
       "xgboost": {
         "success": true,
-        "elapsed": 0.99,
+        "elapsed": 0.97,
         "metrics": {
           "red_mse": 4.3529,
           "red_mae": 1.7811
@@ -482,34 +480,34 @@
   {
     "lottery": "pls",
     "name": "排列3",
-    "history_count": 7794,
-    "latest_issue": "26319",
+    "history_count": 7795,
+    "latest_issue": "26320",
     "models": {
       "xgboost": {
         "success": true,
-        "elapsed": 0.59,
+        "elapsed": 0.58,
         "metrics": {
-          "red_mse": 6.3266,
-          "red_mae": 2.1659
+          "red_mse": 6.3456,
+          "red_mae": 2.169
         },
-        "samples": 7774
+        "samples": 7775
       }
     }
   },
   {
     "lottery": "plw",
     "name": "排列5",
-    "history_count": 7794,
-    "latest_issue": "26319",
+    "history_count": 7795,
+    "latest_issue": "26320",
     "models": {
       "xgboost": {
         "success": true,
-        "elapsed": 1.1,
+        "elapsed": 1.12,
         "metrics": {
-          "red_mse": 6.1395,
-          "red_mae": 2.1329
+          "red_mse": 6.1288,
+          "red_mae": 2.1305
         },
-        "samples": 7774
+        "samples": 7775
       }
     }
   }

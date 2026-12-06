@@ -4,7 +4,7 @@
     "name": "双色球",
     "target_issue": "26140",
     "based_on_issue": "26139",
-    "predict_time": "2026-12-05 22:16:38",
+    "predict_time": "2026-12-06 06:37:02",
     "status": "pending",
     "actual_reds": [],
     "actual_blues": [],
@@ -4506,7 +4506,7 @@
     "name": "七星彩",
     "target_issue": "26140",
     "based_on_issue": "26139",
-    "predict_time": "2026-12-05 22:16:41",
+    "predict_time": "2026-12-06 06:37:06",
     "status": "pending",
     "actual_reds": [],
     "actual_blues": [],
@@ -6306,7 +6306,7 @@
     "name": "七乐彩",
     "target_issue": "26141",
     "based_on_issue": "26140",
-    "predict_time": "2026-12-05 22:16:40",
+    "predict_time": "2026-12-06 06:37:05",
     "status": "pending",
     "actual_reds": [],
     "actual_blues": [],
@@ -6483,8 +6483,8 @@
           2,
           4,
           5,
+          7,
           14,
-          17,
           20,
           23
         ],
@@ -11316,7 +11316,7 @@
     "name": "排列5",
     "target_issue": "26326",
     "based_on_issue": "26325",
-    "predict_time": "2026-12-05 22:16:41",
+    "predict_time": "2026-12-06 06:37:06",
     "status": "pending",
     "actual_reds": [],
     "actual_blues": [],
@@ -14714,7 +14714,7 @@
     "name": "排列3",
     "target_issue": "26326",
     "based_on_issue": "26325",
-    "predict_time": "2026-12-05 22:16:41",
+    "predict_time": "2026-12-06 06:37:06",
     "status": "pending",
     "actual_reds": [],
     "actual_blues": [],
@@ -14760,7 +14760,7 @@
         "model": "权重融合",
         "reds": [
           2,
-          4,
+          2,
           5
         ],
         "blues": []
@@ -17742,7 +17742,7 @@
     "name": "福彩3D",
     "target_issue": "2026326",
     "based_on_issue": "2026325",
-    "predict_time": "2026-12-05 22:16:40",
+    "predict_time": "2026-12-06 06:37:05",
     "status": "pending",
     "actual_reds": [],
     "actual_blues": [],
@@ -17788,8 +17788,8 @@
         "model": "权重融合",
         "reds": [
           3,
-          5,
-          8
+          3,
+          5
         ],
         "blues": []
       }
@@ -20770,7 +20770,7 @@
     "name": "大乐透",
     "target_issue": "26140",
     "based_on_issue": "26139",
-    "predict_time": "2026-12-05 22:16:40",
+    "predict_time": "2026-12-06 06:37:04",
     "status": "pending",
     "actual_reds": [],
     "actual_blues": [],

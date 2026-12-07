@@ -4,7 +4,7 @@
     "name": "双色球",
     "target_issue": "26141",
     "based_on_issue": "26140",
-    "predict_time": "2026-12-06 22:21:33",
+    "predict_time": "2026-12-07 07:06:41",
     "status": "pending",
     "actual_reds": [],
     "actual_blues": [],
@@ -97,15 +97,15 @@
       {
         "model": "K-Means",
         "reds": [
-          3,
-          6,
-          13,
+          7,
+          12,
           14,
-          18,
-          20
+          20,
+          26,
+          27
         ],
         "blues": [
-          5
+          12
         ]
       },
       {
@@ -4782,7 +4782,7 @@
     "name": "七星彩",
     "target_issue": "26141",
     "based_on_issue": "26140",
-    "predict_time": "2026-12-06 22:21:36",
+    "predict_time": "2026-12-07 07:06:46",
     "status": "pending",
     "actual_reds": [],
     "actual_blues": [],
@@ -4845,9 +4845,9 @@
         "reds": [
           1,
           1,
-          1,
-          1,
           4,
+          4,
+          5,
           6,
           6
         ],
@@ -6705,7 +6705,7 @@
     "name": "七乐彩",
     "target_issue": "26141",
     "based_on_issue": "26140",
-    "predict_time": "2026-12-06 22:21:35",
+    "predict_time": "2026-12-07 07:06:44",
     "status": "pending",
     "actual_reds": [],
     "actual_blues": [],
@@ -6804,16 +6804,16 @@
       {
         "model": "K-Means",
         "reds": [
-          5,
+          2,
+          7,
+          9,
           13,
           14,
-          16,
-          19,
-          23,
-          25
+          21,
+          28
         ],
         "blues": [
-          12
+          18
         ]
       },
       {
@@ -11715,7 +11715,7 @@
     "name": "排列5",
     "target_issue": "26327",
     "based_on_issue": "26326",
-    "predict_time": "2026-12-06 22:21:36",
+    "predict_time": "2026-12-07 07:06:46",
     "status": "pending",
     "actual_reds": [],
     "actual_blues": [],
@@ -11770,7 +11770,7 @@
         "reds": [
           0,
           2,
-          4,
+          3,
           5,
           7
         ],
@@ -15224,7 +15224,7 @@
     "name": "排列3",
     "target_issue": "26327",
     "based_on_issue": "26326",
-    "predict_time": "2026-12-06 22:21:36",
+    "predict_time": "2026-12-07 07:06:46",
     "status": "pending",
     "actual_reds": [],
     "actual_blues": [],
@@ -18351,7 +18351,7 @@
     "name": "福彩3D",
     "target_issue": "2026327",
     "based_on_issue": "2026326",
-    "predict_time": "2026-12-06 22:21:35",
+    "predict_time": "2026-12-07 07:06:44",
     "status": "pending",
     "actual_reds": [],
     "actual_blues": [],
@@ -21478,7 +21478,7 @@
     "name": "大乐透",
     "target_issue": "26140",
     "based_on_issue": "26139",
-    "predict_time": "2026-12-06 22:21:34",
+    "predict_time": "2026-12-07 07:06:43",
     "status": "pending",
     "actual_reds": [],
     "actual_blues": [],
@@ -21572,10 +21572,10 @@
         "model": "K-Means",
         "reds": [
           1,
-          5,
-          10,
           22,
-          29
+          25,
+          29,
+          32
         ],
         "blues": [
           4,

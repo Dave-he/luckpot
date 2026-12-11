@@ -2,9 +2,9 @@
   {
     "lottery": "ssq",
     "name": "双色球",
-    "target_issue": "26142",
-    "based_on_issue": "26141",
-    "predict_time": "2026-12-10 05:37:46",
+    "target_issue": "26143",
+    "based_on_issue": "26142",
+    "predict_time": "2026-12-11 07:35:20",
     "status": "pending",
     "actual_reds": [],
     "actual_blues": [],
@@ -13,71 +13,71 @@
       {
         "model": "XGBoost",
         "reds": [
-          6,
-          12,
+          4,
+          8,
+          11,
           18,
-          22,
-          25,
-          30
+          24,
+          27
         ],
         "blues": [
-          7
+          10
         ]
       },
       {
         "model": "MLP神经网络",
         "reds": [
           1,
-          22,
-          23,
-          26,
+          4,
+          16,
+          19,
           30,
-          32
+          33
         ],
         "blues": [
-          6
+          4
         ]
       },
       {
         "model": "随机森林",
         "reds": [
           13,
+          14,
+          16,
           17,
           19,
-          20,
-          21,
-          23
+          21
         ],
         "blues": [
-          3
+          8
         ]
       },
       {
         "model": "马尔可夫链",
         "reds": [
-          10,
+          1,
+          3,
+          5,
           15,
-          20,
-          28,
-          32,
-          33
+          21,
+          22
         ],
         "blues": [
-          1
+          8
         ]
       },
       {
         "model": "朴素贝叶斯",
         "reds": [
-          25,
-          26,
-          28,
-          30,
-          31,
-          33
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
         ],
         "blues": [
-          1
+          11
         ]
       },
       {
@@ -97,24 +97,24 @@
       {
         "model": "K-Means",
         "reds": [
-          2,
-          9,
-          15,
+          1,
+          13,
           18,
-          26,
+          22,
+          30,
           32
         ],
         "blues": [
-          12
+          3
         ]
       },
       {
         "model": "LSTM",
         "reds": [
           2,
+          3,
+          4,
           6,
-          10,
-          22,
           24,
           30
         ],
@@ -139,6 +139,259 @@
       {
         "model": "冷号回补",
         "reds": [
+          4,
+          13,
+          17,
+          25,
+          26,
+          31
+        ],
+        "blues": [
+          7
+        ]
+      },
+      {
+        "model": "综合推荐",
+        "reds": [
+          4,
+          10,
+          13,
+          25,
+          26,
+          30
+        ],
+        "blues": [
+          12
+        ]
+      },
+      {
+        "model": "权重融合",
+        "reds": [
+          4,
+          10,
+          13,
+          17,
+          22,
+          26
+        ],
+        "blues": [
+          11
+        ]
+      }
+    ]
+  },
+  {
+    "lottery": "ssq",
+    "name": "双色球",
+    "target_issue": "26142",
+    "based_on_issue": "26141",
+    "predict_time": "2026-12-10 05:37:46",
+    "status": "settled",
+    "actual_reds": [
+      1,
+      3,
+      5,
+      15,
+      21,
+      22
+    ],
+    "actual_blues": [
+      8
+    ],
+    "draw_date": "2026-12-10",
+    "models": [
+      {
+        "model": "XGBoost",
+        "reds": [
+          6,
+          12,
+          18,
+          22,
+          25,
+          30
+        ],
+        "blues": [
+          7
+        ],
+        "red_hits": 1,
+        "blue_hits": 0,
+        "red_total": 6,
+        "blue_total": 1,
+        "full_red": false,
+        "full_blue": false,
+        "full_match": false
+      },
+      {
+        "model": "MLP神经网络",
+        "reds": [
+          1,
+          22,
+          23,
+          26,
+          30,
+          32
+        ],
+        "blues": [
+          6
+        ],
+        "red_hits": 2,
+        "blue_hits": 0,
+        "red_total": 6,
+        "blue_total": 1,
+        "full_red": false,
+        "full_blue": false,
+        "full_match": false
+      },
+      {
+        "model": "随机森林",
+        "reds": [
+          13,
+          17,
+          19,
+          20,
+          21,
+          23
+        ],
+        "blues": [
+          3
+        ],
+        "red_hits": 1,
+        "blue_hits": 0,
+        "red_total": 6,
+        "blue_total": 1,
+        "full_red": false,
+        "full_blue": false,
+        "full_match": false
+      },
+      {
+        "model": "马尔可夫链",
+        "reds": [
+          10,
+          15,
+          20,
+          28,
+          32,
+          33
+        ],
+        "blues": [
+          1
+        ],
+        "red_hits": 1,
+        "blue_hits": 0,
+        "red_total": 6,
+        "blue_total": 1,
+        "full_red": false,
+        "full_blue": false,
+        "full_match": false
+      },
+      {
+        "model": "朴素贝叶斯",
+        "reds": [
+          25,
+          26,
+          28,
+          30,
+          31,
+          33
+        ],
+        "blues": [
+          1
+        ],
+        "red_hits": 0,
+        "blue_hits": 0,
+        "red_total": 6,
+        "blue_total": 1,
+        "full_red": false,
+        "full_blue": false,
+        "full_match": false
+      },
+      {
+        "model": "蒙特卡洛",
+        "reds": [
+          4,
+          10,
+          22,
+          26,
+          27,
+          30
+        ],
+        "blues": [
+          11
+        ],
+        "red_hits": 1,
+        "blue_hits": 0,
+        "red_total": 6,
+        "blue_total": 1,
+        "full_red": false,
+        "full_blue": false,
+        "full_match": false
+      },
+      {
+        "model": "K-Means",
+        "reds": [
+          2,
+          9,
+          15,
+          18,
+          26,
+          32
+        ],
+        "blues": [
+          12
+        ],
+        "red_hits": 1,
+        "blue_hits": 0,
+        "red_total": 6,
+        "blue_total": 1,
+        "full_red": false,
+        "full_blue": false,
+        "full_match": false
+      },
+      {
+        "model": "LSTM",
+        "reds": [
+          2,
+          6,
+          10,
+          22,
+          24,
+          30
+        ],
+        "blues": [
+          4
+        ],
+        "red_hits": 1,
+        "blue_hits": 0,
+        "red_total": 6,
+        "blue_total": 1,
+        "full_red": false,
+        "full_blue": false,
+        "full_match": false
+      },
+      {
+        "model": "热号推荐",
+        "reds": [
+          2,
+          4,
+          10,
+          20,
+          26,
+          30
+        ],
+        "blues": [
+          12
+        ],
+        "red_hits": 0,
+        "blue_hits": 0,
+        "red_total": 6,
+        "blue_total": 1,
+        "full_red": false,
+        "full_blue": false,
+        "full_match": false
+      },
+      {
+        "model": "冷号回补",
+        "reds": [
           3,
           4,
           5,
@@ -148,7 +401,14 @@
         ],
         "blues": [
           7
-        ]
+        ],
+        "red_hits": 2,
+        "blue_hits": 0,
+        "red_total": 6,
+        "blue_total": 1,
+        "full_red": false,
+        "full_blue": false,
+        "full_match": false
       },
       {
         "model": "综合推荐",
@@ -162,7 +422,14 @@
         ],
         "blues": [
           12
-        ]
+        ],
+        "red_hits": 1,
+        "blue_hits": 0,
+        "red_total": 6,
+        "blue_total": 1,
+        "full_red": false,
+        "full_blue": false,
+        "full_match": false
       },
       {
         "model": "权重融合",
@@ -176,9 +443,18 @@
         ],
         "blues": [
           1
-        ]
+        ],
+        "red_hits": 1,
+        "blue_hits": 0,
+        "red_total": 6,
+        "blue_total": 1,
+        "full_red": false,
+        "full_blue": false,
+        "full_match": false
       }
-    ]
+    ],
+    "settle_time": "2026-12-11 07:39:29",
+    "best_red_hits": 2
   },
   {
     "lottery": "ssq",
@@ -5058,7 +5334,7 @@
     "name": "七星彩",
     "target_issue": "26142",
     "based_on_issue": "26141",
-    "predict_time": "2026-12-10 05:37:49",
+    "predict_time": "2026-12-11 07:35:25",
     "status": "pending",
     "actual_reds": [],
     "actual_blues": [],
@@ -7104,7 +7380,7 @@
     "name": "七乐彩",
     "target_issue": "26143",
     "based_on_issue": "26142",
-    "predict_time": "2026-12-10 05:37:48",
+    "predict_time": "2026-12-11 07:35:23",
     "status": "pending",
     "actual_reds": [],
     "actual_blues": [],
@@ -12690,9 +12966,9 @@
   {
     "lottery": "plw",
     "name": "排列5",
-    "target_issue": "26330",
-    "based_on_issue": "26329",
-    "predict_time": "2026-12-10 05:37:49",
+    "target_issue": "26331",
+    "based_on_issue": "26330",
+    "predict_time": "2026-12-11 07:35:25",
     "status": "pending",
     "actual_reds": [],
     "actual_blues": [],
@@ -12745,15 +13021,126 @@
       {
         "model": "权重融合",
         "reds": [
-          3,
+          2,
           4,
-          5,
+          4,
           5,
           7
         ],
         "blues": []
       }
     ]
+  },
+  {
+    "lottery": "plw",
+    "name": "排列5",
+    "target_issue": "26330",
+    "based_on_issue": "26329",
+    "predict_time": "2026-12-10 05:37:49",
+    "status": "settled",
+    "actual_reds": [
+      1,
+      2,
+      5,
+      5,
+      8
+    ],
+    "actual_blues": [],
+    "draw_date": "2026-12-10",
+    "models": [
+      {
+        "model": "XGBoost",
+        "reds": [
+          4,
+          5,
+          5,
+          5,
+          5
+        ],
+        "blues": [],
+        "red_hits": 2,
+        "blue_hits": 0,
+        "red_total": 5,
+        "blue_total": 0,
+        "full_red": false,
+        "full_blue": true,
+        "full_match": false
+      },
+      {
+        "model": "热号推荐",
+        "reds": [
+          2,
+          3,
+          4,
+          5,
+          7
+        ],
+        "blues": [],
+        "red_hits": 1,
+        "blue_hits": 0,
+        "red_total": 5,
+        "blue_total": 0,
+        "full_red": false,
+        "full_blue": true,
+        "full_match": false
+      },
+      {
+        "model": "冷号回补",
+        "reds": [
+          0,
+          6,
+          6,
+          9,
+          9
+        ],
+        "blues": [],
+        "red_hits": 0,
+        "blue_hits": 0,
+        "red_total": 5,
+        "blue_total": 0,
+        "full_red": false,
+        "full_blue": true,
+        "full_match": false
+      },
+      {
+        "model": "综合推荐",
+        "reds": [
+          2,
+          3,
+          4,
+          5,
+          7
+        ],
+        "blues": [],
+        "red_hits": 1,
+        "blue_hits": 0,
+        "red_total": 5,
+        "blue_total": 0,
+        "full_red": false,
+        "full_blue": true,
+        "full_match": false
+      },
+      {
+        "model": "权重融合",
+        "reds": [
+          3,
+          4,
+          5,
+          5,
+          7
+        ],
+        "blues": [],
+        "red_hits": 2,
+        "blue_hits": 0,
+        "red_total": 5,
+        "blue_total": 0,
+        "full_red": false,
+        "full_blue": true,
+        "full_match": false
+      }
+    ],
+    "settle_time": "2026-12-11 07:39:29",
+    "best_red_hits": 2
   },
   {
     "lottery": "plw",
@@ -16532,9 +16919,9 @@
   {
     "lottery": "pls",
     "name": "排列3",
-    "target_issue": "26330",
-    "based_on_issue": "26329",
-    "predict_time": "2026-12-10 05:37:49",
+    "target_issue": "26331",
+    "based_on_issue": "26330",
+    "predict_time": "2026-12-11 07:35:25",
     "status": "pending",
     "actual_reds": [],
     "actual_blues": [],
@@ -16544,7 +16931,7 @@
         "model": "XGBoost",
         "reds": [
           4,
-          4,
+          5,
           5
         ],
         "blues": []
@@ -16581,11 +16968,110 @@
         "reds": [
           2,
           3,
-          4
+          5
         ],
         "blues": []
       }
     ]
+  },
+  {
+    "lottery": "pls",
+    "name": "排列3",
+    "target_issue": "26330",
+    "based_on_issue": "26329",
+    "predict_time": "2026-12-10 05:37:49",
+    "status": "settled",
+    "actual_reds": [
+      1,
+      5,
+      5
+    ],
+    "actual_blues": [],
+    "draw_date": "2026-12-10",
+    "models": [
+      {
+        "model": "XGBoost",
+        "reds": [
+          4,
+          4,
+          5
+        ],
+        "blues": [],
+        "red_hits": 1,
+        "blue_hits": 0,
+        "red_total": 3,
+        "blue_total": 0,
+        "full_red": false,
+        "full_blue": true,
+        "full_match": false
+      },
+      {
+        "model": "热号推荐",
+        "reds": [
+          2,
+          3,
+          5
+        ],
+        "blues": [],
+        "red_hits": 1,
+        "blue_hits": 0,
+        "red_total": 3,
+        "blue_total": 0,
+        "full_red": false,
+        "full_blue": true,
+        "full_match": false
+      },
+      {
+        "model": "冷号回补",
+        "reds": [
+          6,
+          6,
+          9
+        ],
+        "blues": [],
+        "red_hits": 0,
+        "blue_hits": 0,
+        "red_total": 3,
+        "blue_total": 0,
+        "full_red": false,
+        "full_blue": true,
+        "full_match": false
+      },
+      {
+        "model": "综合推荐",
+        "reds": [
+          2,
+          3,
+          5
+        ],
+        "blues": [],
+        "red_hits": 1,
+        "blue_hits": 0,
+        "red_total": 3,
+        "blue_total": 0,
+        "full_red": false,
+        "full_blue": true,
+        "full_match": false
+      },
+      {
+        "model": "权重融合",
+        "reds": [
+          2,
+          3,
+          4
+        ],
+        "blues": [],
+        "red_hits": 0,
+        "blue_hits": 0,
+        "red_total": 3,
+        "blue_total": 0,
+        "full_red": false,
+        "full_blue": true,
+        "full_match": false
+      }
+    ],
+    "settle_time": "2026-12-11 07:39:29",
+    "best_red_hits": 1
   },
   {
     "lottery": "pls",
@@ -19956,9 +20442,9 @@
   {
     "lottery": "fc3d",
     "name": "福彩3D",
-    "target_issue": "2026330",
-    "based_on_issue": "2026329",
-    "predict_time": "2026-12-10 05:37:48",
+    "target_issue": "2026331",
+    "based_on_issue": "2026330",
+    "predict_time": "2026-12-11 07:35:23",
     "status": "pending",
     "actual_reds": [],
     "actual_blues": [],
@@ -19968,7 +20454,7 @@
         "model": "XGBoost",
         "reds": [
           4,
-          5,
+          4,
           5
         ],
         "blues": []
@@ -19976,8 +20462,8 @@
       {
         "model": "热号推荐",
         "reds": [
-          0,
-          2,
+          3,
+          4,
           8
         ],
         "blues": []
@@ -19994,11 +20480,101 @@
       {
         "model": "综合推荐",
         "reds": [
+          3,
+          4,
+          8
+        ],
+        "blues": []
+      },
+      {
+        "model": "权重融合",
+        "reds": [
+          3,
+          4,
+          8
+        ],
+        "blues": []
+      }
+    ]
+  },
+  {
+    "lottery": "fc3d",
+    "name": "福彩3D",
+    "target_issue": "2026330",
+    "based_on_issue": "2026329",
+    "predict_time": "2026-12-10 05:37:48",
+    "status": "settled",
+    "actual_reds": [
+      1,
+      4,
+      4
+    ],
+    "actual_blues": [],
+    "draw_date": "2026-12-10",
+    "models": [
+      {
+        "model": "XGBoost",
+        "reds": [
+          4,
+          5,
+          5
+        ],
+        "blues": [],
+        "red_hits": 0,
+        "blue_hits": 0,
+        "red_total": 3,
+        "blue_total": 0,
+        "full_red": false,
+        "full_blue": true,
+        "full_match": false
+      },
+      {
+        "model": "热号推荐",
+        "reds": [
           0,
           2,
           8
         ],
-        "blues": []
+        "blues": [],
+        "red_hits": 0,
+        "blue_hits": 0,
+        "red_total": 3,
+        "blue_total": 0,
+        "full_red": false,
+        "full_blue": true,
+        "full_match": false
+      },
+      {
+        "model": "冷号回补",
+        "reds": [
+          2,
+          4,
+          9
+        ],
+        "blues": [],
+        "red_hits": 1,
+        "blue_hits": 0,
+        "red_total": 3,
+        "blue_total": 0,
+        "full_red": false,
+        "full_blue": true,
+        "full_match": false
+      },
+      {
+        "model": "综合推荐",
+        "reds": [
+          0,
+          2,
+          8
+        ],
+        "blues": [],
+        "red_hits": 0,
+        "blue_hits": 0,
+        "red_total": 3,
+        "blue_total": 0,
+        "full_red": false,
+        "full_blue": true,
+        "full_match": false
       },
       {
         "model": "权重融合",
@@ -20007,9 +20583,18 @@
           2,
           4
         ],
-        "blues": []
+        "blues": [],
+        "red_hits": 1,
+        "blue_hits": 0,
+        "red_total": 3,
+        "blue_total": 0,
+        "full_red": false,
+        "full_blue": true,
+        "full_match": false
       }
-    ]
+    ],
+    "settle_time": "2026-12-11 07:39:29",
+    "best_red_hits": 1
   },
   {
     "lottery": "fc3d",
@@ -23382,7 +23967,7 @@
     "name": "大乐透",
     "target_issue": "26142",
     "based_on_issue": "26141",
-    "predict_time": "2026-12-10 05:37:47",
+    "predict_time": "2026-12-11 07:35:22",
     "status": "pending",
     "actual_reds": [],
     "actual_blues": [],
@@ -23545,7 +24130,7 @@
       {
         "model": "权重融合",
         "reds": [
-          6,
+          11,
           12,
           17,
           18,

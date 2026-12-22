@@ -3,119 +3,119 @@
     "lottery": "ssq",
     "name": "双色球",
     "schedule": "每周二、四、日",
-    "predict_time": "2026-12-22 06:02:04",
-    "latest_issue": "26146",
+    "predict_time": "2026-12-22 20:48:10",
+    "latest_issue": "26147",
     "latest_reds": [
-      2,
-      11,
-      13,
-      15,
-      25,
-      31
+      9,
+      10,
+      17,
+      19,
+      29,
+      33
     ],
     "latest_blues": [
-      14
+      12
     ],
-    "history_count": 5123,
+    "history_count": 5124,
     "weighted_prediction": {
       "reds": [
-        3,
         10,
         15,
-        19,
-        24,
-        30
+        16,
+        20,
+        26,
+        29
       ],
       "blues": [
-        11
+        12
       ]
     },
     "weights_used": {
-      "trad_冷号回补": 0.1836,
-      "kmeans": 0.0251,
-      "xgboost": 0.2713,
-      "markov": 0.0739,
-      "trad_热号推荐": 0.0985,
-      "random_forest": 0.0902,
-      "trad_综合推荐": 0.0291,
-      "trad_随机机选": 0.0665,
-      "monte_carlo": 0.0363,
-      "naive_bayes": 0.1255
+      "monte_carlo": 0.0357,
+      "trad_热号推荐": 0.1234,
+      "trad_冷号回补": 0.2182,
+      "markov": 0.062,
+      "trad_随机机选": 0.0609,
+      "random_forest": 0.0961,
+      "xgboost": 0.2021,
+      "trad_综合推荐": 0.0483,
+      "kmeans": 0.0376,
+      "naive_bayes": 0.1157
     },
     "active_algos": [
-      "trad_冷号回补",
-      "kmeans",
-      "xgboost",
-      "markov",
-      "trad_热号推荐",
-      "random_forest",
-      "trad_综合推荐",
-      "trad_随机机选",
       "monte_carlo",
+      "trad_热号推荐",
+      "trad_冷号回补",
+      "markov",
+      "trad_随机机选",
+      "random_forest",
+      "xgboost",
+      "trad_综合推荐",
+      "kmeans",
       "naive_bayes"
     ],
     "top_red_scores": [
       [
-        19,
-        0.8295
-      ],
-      [
         10,
-        0.8277
+        0.7846
       ],
       [
-        30,
-        0.6886
+        20,
+        0.6494
       ],
       [
-        15,
-        0.6758
-      ],
-      [
-        3,
-        0.6263
-      ],
-      [
-        24,
-        0.6145
-      ],
-      [
-        4,
-        0.5888
+        16,
+        0.6308
       ],
       [
         29,
-        0.5643
+        0.6186
       ],
       [
-        14,
-        0.5553
+        15,
+        0.5976
       ],
       [
         26,
-        0.5447
+        0.5919
+      ],
+      [
+        24,
+        0.5858
+      ],
+      [
+        9,
+        0.5818
+      ],
+      [
+        30,
+        0.5685
+      ],
+      [
+        21,
+        0.5456
       ]
     ],
     "top_blue_scores": [
       [
-        11,
-        0.549
+        12,
+        0.6233
       ],
       [
-        12,
-        0.5343
+        8,
+        0.4743
       ],
       [
         9,
-        0.532
+        0.4676
       ],
       [
-        10,
-        0.5097
+        7,
+        0.4122
       ],
       [
-        14,
-        0.4712
+        11,
+        0.3455
       ]
     ],
     "is_repeatable": false
@@ -124,7 +124,7 @@
     "lottery": "dlt",
     "name": "大乐透",
     "schedule": "每周一、三、六",
-    "predict_time": "2026-12-22 06:02:04",
+    "predict_time": "2026-12-22 20:48:11",
     "latest_issue": "26146",
     "latest_reds": [
       2,
@@ -141,9 +141,9 @@
     "weighted_prediction": {
       "reds": [
         2,
-        6,
         11,
         19,
+        24,
         25
       ],
       "blues": [
@@ -152,91 +152,91 @@
       ]
     },
     "weights_used": {
-      "trad_冷号回补": 0.29292929292929293,
-      "kmeans": 0.06410641064106411,
-      "xgboost": 0.1345134513451345,
-      "markov": 0.0404040404040404,
-      "trad_热号推荐": 0.07570757075707571,
-      "random_forest": 0.1132113211321132,
-      "trad_综合推荐": 0.0954095409540954,
-      "trad_随机机选": 0.11591159115911591,
-      "monte_carlo": 0.0375037503750375,
-      "naive_bayes": 0.030303030303030304
+      "monte_carlo": 0.037803780378037805,
+      "trad_热号推荐": 0.0786078607860786,
+      "trad_冷号回补": 0.27962796279627966,
+      "markov": 0.039803980398039805,
+      "trad_随机机选": 0.10511051105110511,
+      "random_forest": 0.12441244124412441,
+      "xgboost": 0.15121512151215122,
+      "trad_综合推荐": 0.0924092409240924,
+      "kmeans": 0.061006100610061,
+      "naive_bayes": 0.030003000300030003
     },
     "active_algos": [
-      "trad_冷号回补",
-      "kmeans",
-      "xgboost",
-      "markov",
-      "trad_热号推荐",
-      "random_forest",
-      "trad_综合推荐",
-      "trad_随机机选",
       "monte_carlo",
+      "trad_热号推荐",
+      "trad_冷号回补",
+      "markov",
+      "trad_随机机选",
+      "random_forest",
+      "xgboost",
+      "trad_综合推荐",
+      "kmeans",
       "naive_bayes"
     ],
     "top_red_scores": [
       [
         11,
-        0.8406
+        0.8452
       ],
       [
         25,
-        0.7385
+        0.7227
       ],
       [
         19,
-        0.7053
-      ],
-      [
-        2,
-        0.6859
-      ],
-      [
-        6,
-        0.6823
+        0.7131
       ],
       [
         24,
-        0.6692
+        0.6636
       ],
       [
-        22,
-        0.6628
+        2,
+        0.6621
       ],
       [
-        1,
-        0.6613
+        6,
+        0.658
       ],
       [
         12,
-        0.6589
+        0.6472
       ],
       [
-        18,
-        0.641
+        20,
+        0.6437
+      ],
+      [
+        22,
+        0.6388
+      ],
+      [
+        1,
+        0.6373
       ]
     ],
     "top_blue_scores": [
       [
         6,
-        0.7001
+        0.6866
       ],
       [
         4,
-        0.6878
+        0.6739
       ],
       [
         9,
-        0.6787
+        0.6665
       ],
       [
         12,
-        0.6514
+        0.6276
       ],
       [
         7,
-        0.6387
+        0.627
       ]
     ],
     "is_repeatable": false
@@ -245,15 +245,15 @@
     "lottery": "fc3d",
     "name": "福彩3D",
     "schedule": "每日开奖",
-    "predict_time": "2026-12-22 06:02:04",
-    "latest_issue": "2026341",
+    "predict_time": "2026-12-22 20:48:11",
+    "latest_issue": "2026342",
     "latest_reds": [
-      2,
-      5,
-      3
+      7,
+      7,
+      0
     ],
     "latest_blues": [],
-    "history_count": 4846,
+    "history_count": 4847,
     "is_repeatable": true,
     "weighted_prediction": {
       "reds": [
@@ -284,7 +284,7 @@
     "lottery": "qlc",
     "name": "七乐彩",
     "schedule": "每周一、三、五",
-    "predict_time": "2026-12-22 06:02:05",
+    "predict_time": "2026-12-22 20:48:12",
     "latest_issue": "26147",
     "latest_reds": [
       1,
@@ -310,95 +310,95 @@
         23
       ],
       "blues": [
-        14
+        9
       ]
     },
     "weights_used": {
-      "trad_冷号回补": 0.06760000000000001,
-      "kmeans": 0.06880000000000001,
-      "xgboost": 0.10610000000000001,
-      "markov": 0.08930000000000002,
-      "trad_热号推荐": 0.10790000000000001,
-      "random_forest": 0.10330000000000002,
-      "trad_综合推荐": 0.15170000000000003,
-      "trad_随机机选": 0.07620000000000002,
-      "monte_carlo": 0.09900000000000002,
-      "naive_bayes": 0.13010000000000002
+      "monte_carlo": 0.09939006099390062,
+      "trad_热号推荐": 0.10568943105689431,
+      "trad_冷号回补": 0.06699330066993302,
+      "markov": 0.0964903509649035,
+      "trad_随机机选": 0.0661933806619338,
+      "random_forest": 0.12318768123187682,
+      "xgboost": 0.0908909109089091,
+      "trad_综合推荐": 0.1523847615238476,
+      "kmeans": 0.0736926307369263,
+      "naive_bayes": 0.1250874912508749
     },
     "active_algos": [
-      "trad_冷号回补",
-      "kmeans",
-      "xgboost",
-      "markov",
-      "trad_热号推荐",
-      "random_forest",
-      "trad_综合推荐",
-      "trad_随机机选",
       "monte_carlo",
+      "trad_热号推荐",
+      "trad_冷号回补",
+      "markov",
+      "trad_随机机选",
+      "random_forest",
+      "xgboost",
+      "trad_综合推荐",
+      "kmeans",
       "naive_bayes"
     ],
     "top_red_scores": [
       [
         2,
-        0.7469
+        0.7306
       ],
       [
         6,
-        0.7012
-      ],
-      [
-        14,
-        0.6215
-      ],
-      [
-        23,
-        0.6133
+        0.6704
       ],
       [
         12,
-        0.6044
+        0.6201
       ],
       [
-        17,
-        0.5655
+        14,
+        0.6109
+      ],
+      [
+        23,
+        0.5852
       ],
       [
         8,
-        0.5624
+        0.5673
+      ],
+      [
+        17,
+        0.5632
       ],
       [
         11,
-        0.5522
+        0.5473
       ],
       [
         4,
-        0.5394
+        0.5192
       ],
       [
         9,
-        0.5232
+        0.5056
       ]
     ],
     "top_blue_scores": [
       [
-        14,
-        0.4758
-      ],
-      [
         9,
-        0.4705
+        0.4594
       ],
       [
-        21,
-        0.4559
+        14,
+        0.4576
       ],
       [
         11,
-        0.4538
+        0.4556
+      ],
+      [
+        21,
+        0.4417
       ],
       [
         27,
-        0.4078
+        0.3988
       ]
     ],
     "is_repeatable": false
@@ -407,24 +407,24 @@
     "lottery": "qxc",
     "name": "七星彩",
     "schedule": "每周二、五、日",
-    "predict_time": "2026-12-22 06:02:05",
-    "latest_issue": "26146",
+    "predict_time": "2026-12-22 20:48:12",
+    "latest_issue": "26147",
     "latest_reds": [
+      5,
+      2,
+      1,
+      9,
       7,
       0,
-      4,
-      9,
-      2,
-      9,
-      13
+      11
     ],
     "latest_blues": [],
-    "history_count": 3430,
+    "history_count": 3431,
     "is_repeatable": true,
     "weighted_prediction": {
       "reds": [
-        6,
-        6,
+        3,
+        0,
         2,
         0,
         2,
@@ -454,19 +454,19 @@
     "lottery": "pls",
     "name": "排列3",
     "schedule": "每日开奖",
-    "predict_time": "2026-12-22 06:02:05",
-    "latest_issue": "26341",
+    "predict_time": "2026-12-22 20:48:12",
+    "latest_issue": "26342",
     "latest_reds": [
-      0,
       5,
-      8
+      8,
+      9
     ],
     "latest_blues": [],
-    "history_count": 7816,
+    "history_count": 7817,
     "is_repeatable": true,
     "weighted_prediction": {
       "reds": [
-        9,
+        5,
         5,
         2
       ],
@@ -493,21 +493,21 @@
     "lottery": "plw",
     "name": "排列5",
     "schedule": "每日开奖",
-    "predict_time": "2026-12-22 06:02:05",
-    "latest_issue": "26341",
+    "predict_time": "2026-12-22 20:48:12",
+    "latest_issue": "26342",
     "latest_reds": [
-      0,
       5,
       8,
-      4,
-      1
+      9,
+      3,
+      4
     ],
     "latest_blues": [],
-    "history_count": 7816,
+    "history_count": 7817,
     "is_repeatable": true,
     "weighted_prediction": {
       "reds": [
-        4,
+        5,
         5,
         2,
         4,

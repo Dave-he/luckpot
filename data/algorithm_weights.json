@@ -1,6 +1,6 @@
 {
   "_meta": {
-    "update_time": "2026-12-21 22:30:00",
+    "update_time": "2026-12-22 06:01:58",
     "backtest_count": 12,
     "merge_alpha": 0.3,
     "description": "动态算法权重 - 基于历史回测命中率计算, EMA平滑更新"
@@ -12,7 +12,7 @@
       "backtest_count": 12,
       "is_repeatable": false,
       "blue_count": 1,
-      "update_time": "2026-12-21 22:29:28",
+      "update_time": "2026-12-22 06:01:26",
       "algorithm_scores": {
         "xgboost": {
           "score": 0.2417,
@@ -132,20 +132,32 @@
           "count": 12
         },
         "trad_随机机选": {
-          "score": 0.175,
-          "red_rate": 0.2222,
-          "blue_rate": 0.0833,
-          "red_hits": 16,
+          "score": 0.1417,
+          "red_rate": 0.2361,
+          "blue_rate": 0.0,
+          "red_hits": 17,
           "red_total": 72,
-          "blue_hits": 1,
+          "blue_hits": 0,
           "blue_total": 12,
           "full_match": 0,
           "full_red": 0,
-          "full_blue": 1,
+          "full_blue": 0,
           "count": 12
         }
       },
       "weights": {
+        "trad_冷号回补": 0.1836,
+        "kmeans": 0.0251,
+        "xgboost": 0.2713,
+        "markov": 0.0739,
+        "trad_热号推荐": 0.0985,
+        "random_forest": 0.0902,
+        "trad_综合推荐": 0.0291,
+        "trad_随机机选": 0.0665,
+        "monte_carlo": 0.0363,
+        "naive_bayes": 0.1255
+      },
+      "previous_weights": {
         "monte_carlo": 0.0375,
         "xgboost": 0.24,
         "naive_bayes": 0.1251,
@@ -156,18 +168,6 @@
         "trad_随机机选": 0.075,
         "markov": 0.0777,
         "random_forest": 0.1011
-      },
-      "previous_weights": {
-        "trad_综合推荐": 0.0304,
-        "naive_bayes": 0.1268,
-        "kmeans": 0.0268,
-        "trad_随机机选": 0.0699,
-        "xgboost": 0.2016,
-        "trad_冷号回补": 0.1942,
-        "trad_热号推荐": 0.1082,
-        "random_forest": 0.1178,
-        "monte_carlo": 0.0399,
-        "markov": 0.0844
       }
     },
     "dlt": {
@@ -176,7 +176,7 @@
       "backtest_count": 12,
       "is_repeatable": false,
       "blue_count": 2,
-      "update_time": "2026-12-21 22:29:40",
+      "update_time": "2026-12-22 06:01:37",
       "algorithm_scores": {
         "xgboost": {
           "score": 0.2033,
@@ -296,12 +296,12 @@
           "count": 12
         },
         "trad_随机机选": {
-          "score": 0.1733,
-          "red_rate": 0.15,
-          "blue_rate": 0.2083,
-          "red_hits": 9,
+          "score": 0.15,
+          "red_rate": 0.1667,
+          "blue_rate": 0.125,
+          "red_hits": 10,
           "red_total": 60,
-          "blue_hits": 5,
+          "blue_hits": 3,
           "blue_total": 24,
           "full_match": 0,
           "full_red": 0,
@@ -310,6 +310,18 @@
         }
       },
       "weights": {
+        "trad_冷号回补": 0.2929,
+        "kmeans": 0.0641,
+        "xgboost": 0.1345,
+        "markov": 0.0404,
+        "trad_热号推荐": 0.0757,
+        "random_forest": 0.1132,
+        "trad_综合推荐": 0.0954,
+        "trad_随机机选": 0.1159,
+        "monte_carlo": 0.0375,
+        "naive_bayes": 0.0303
+      },
+      "previous_weights": {
         "monte_carlo": 0.0369,
         "xgboost": 0.1095,
         "naive_bayes": 0.0305,
@@ -320,18 +332,6 @@
         "trad_随机机选": 0.1371,
         "markov": 0.0411,
         "random_forest": 0.0962
-      },
-      "previous_weights": {
-        "trad_综合推荐": 0.1058,
-        "naive_bayes": 0.0313,
-        "kmeans": 0.0752,
-        "trad_随机机选": 0.1522,
-        "xgboost": 0.0769,
-        "trad_冷号回补": 0.3392,
-        "trad_热号推荐": 0.0657,
-        "random_forest": 0.0743,
-        "monte_carlo": 0.0366,
-        "markov": 0.0427
       }
     },
     "fc3d": {
@@ -340,7 +340,7 @@
       "backtest_count": 12,
       "is_repeatable": true,
       "blue_count": 0,
-      "update_time": "2026-12-21 22:29:41",
+      "update_time": "2026-12-22 06:01:38",
       "algorithm_scores": {
         "xgboost": {
           "count": 12,
@@ -488,39 +488,39 @@
         },
         "trad_随机机选": {
           "count": 12,
-          "red_hits": 5,
+          "red_hits": 13,
           "red_total": 36,
           "blue_hits": 0,
           "blue_total": 0,
-          "full_red": 0,
+          "full_red": 1,
           "full_blue": 0,
-          "full_match": 0,
-          "at_least_1_red": 5,
-          "at_least_2_red": 0,
+          "full_match": 1,
+          "at_least_1_red": 8,
+          "at_least_2_red": 4,
           "at_least_1_blue": 0,
-          "no_prize": 12,
-          "prize_1": 0,
+          "no_prize": 11,
+          "prize_1": 1,
           "prize_2": 0,
           "prize_3": 0,
           "prize_4": 0,
           "prize_5": 0,
           "prize_6": 0,
-          "red_rate": 0.1389,
+          "red_rate": 0.3611,
           "blue_rate": 0,
-          "full_match_rate": 0.0,
-          "at_least_1_red_rate": 0.4167,
-          "at_least_2_red_rate": 0.0,
+          "full_match_rate": 0.0833,
+          "at_least_1_red_rate": 0.6667,
+          "at_least_2_red_rate": 0.3333,
           "at_least_1_blue_rate": 0.0,
-          "total_prize": 0,
-          "total_prize_rate": 0.0,
-          "high_prize": 0,
-          "prize_1_rate": 0.0,
+          "total_prize": 1,
+          "total_prize_rate": 0.0833,
+          "high_prize": 1,
+          "prize_1_rate": 0.0833,
           "prize_2_rate": 0.0,
           "prize_3_rate": 0.0,
           "prize_4_rate": 0.0,
           "prize_5_rate": 0.0,
           "prize_6_rate": 0.0,
-          "score": 0.1389
+          "score": 0.3611
         }
       },
       "weights": {
@@ -538,7 +538,7 @@
       "backtest_count": 12,
       "is_repeatable": false,
       "blue_count": 1,
-      "update_time": "2026-12-21 22:29:54",
+      "update_time": "2026-12-22 06:01:51",
       "algorithm_scores": {
         "xgboost": {
           "score": 0.156,
@@ -658,10 +658,10 @@
           "count": 12
         },
         "trad_随机机选": {
-          "score": 0.1143,
-          "red_rate": 0.1905,
+          "score": 0.1714,
+          "red_rate": 0.2857,
           "blue_rate": 0.0,
-          "red_hits": 16,
+          "red_hits": 24,
           "red_total": 84,
           "blue_hits": 0,
           "blue_total": 12,
@@ -672,6 +672,18 @@
         }
       },
       "weights": {
+        "trad_冷号回补": 0.0676,
+        "kmeans": 0.0688,
+        "xgboost": 0.1061,
+        "markov": 0.0893,
+        "trad_热号推荐": 0.1079,
+        "random_forest": 0.1033,
+        "trad_综合推荐": 0.1517,
+        "trad_随机机选": 0.0762,
+        "monte_carlo": 0.099,
+        "naive_bayes": 0.1301
+      },
+      "previous_weights": {
         "monte_carlo": 0.0997,
         "xgboost": 0.1285,
         "naive_bayes": 0.1388,
@@ -682,18 +694,6 @@
         "trad_随机机选": 0.0776,
         "markov": 0.0805,
         "random_forest": 0.0771
-      },
-      "previous_weights": {
-        "trad_综合推荐": 0.1509,
-        "naive_bayes": 0.1488,
-        "kmeans": 0.0528,
-        "trad_随机机选": 0.1004,
-        "xgboost": 0.1594,
-        "trad_冷号回补": 0.0705,
-        "trad_热号推荐": 0.1167,
-        "random_forest": 0.0361,
-        "monte_carlo": 0.0985,
-        "markov": 0.0656
       }
     },
     "qxc": {
@@ -702,7 +702,7 @@
       "backtest_count": 12,
       "is_repeatable": true,
       "blue_count": 0,
-      "update_time": "2026-12-21 22:29:56",
+      "update_time": "2026-12-22 06:01:54",
       "algorithm_scores": {
         "xgboost": {
           "count": 12,
@@ -850,39 +850,39 @@
         },
         "trad_随机机选": {
           "count": 12,
-          "red_hits": 10,
+          "red_hits": 5,
           "red_total": 84,
           "blue_hits": 0,
           "blue_total": 0,
           "full_red": 0,
           "full_blue": 0,
           "full_match": 0,
-          "at_least_1_red": 5,
-          "at_least_2_red": 4,
+          "at_least_1_red": 4,
+          "at_least_2_red": 1,
           "at_least_1_blue": 0,
-          "no_prize": 10,
+          "no_prize": 12,
           "prize_1": 0,
           "prize_2": 0,
           "prize_3": 0,
           "prize_4": 0,
           "prize_5": 0,
-          "prize_6": 2,
-          "red_rate": 0.119,
+          "prize_6": 0,
+          "red_rate": 0.0595,
           "blue_rate": 0,
           "full_match_rate": 0.0,
-          "at_least_1_red_rate": 0.4167,
-          "at_least_2_red_rate": 0.3333,
+          "at_least_1_red_rate": 0.3333,
+          "at_least_2_red_rate": 0.0833,
           "at_least_1_blue_rate": 0.0,
-          "total_prize": 2,
-          "total_prize_rate": 0.1667,
+          "total_prize": 0,
+          "total_prize_rate": 0.0,
           "high_prize": 0,
           "prize_1_rate": 0.0,
           "prize_2_rate": 0.0,
           "prize_3_rate": 0.0,
           "prize_4_rate": 0.0,
           "prize_5_rate": 0.0,
-          "prize_6_rate": 0.1667,
-          "score": 0.119
+          "prize_6_rate": 0.0,
+          "score": 0.0595
         }
       },
       "weights": {
@@ -900,7 +900,7 @@
       "backtest_count": 12,
       "is_repeatable": true,
       "blue_count": 0,
-      "update_time": "2026-12-21 22:29:58",
+      "update_time": "2026-12-22 06:01:55",
       "algorithm_scores": {
         "xgboost": {
           "count": 12,
@@ -1048,14 +1048,14 @@
         },
         "trad_随机机选": {
           "count": 12,
-          "red_hits": 1,
+          "red_hits": 3,
           "red_total": 36,
           "blue_hits": 0,
           "blue_total": 0,
           "full_red": 0,
           "full_blue": 0,
           "full_match": 0,
-          "at_least_1_red": 1,
+          "at_least_1_red": 3,
           "at_least_2_red": 0,
           "at_least_1_blue": 0,
           "no_prize": 12,
@@ -1065,10 +1065,10 @@
           "prize_4": 0,
           "prize_5": 0,
           "prize_6": 0,
-          "red_rate": 0.0278,
+          "red_rate": 0.0833,
           "blue_rate": 0,
           "full_match_rate": 0.0,
-          "at_least_1_red_rate": 0.0833,
+          "at_least_1_red_rate": 0.25,
           "at_least_2_red_rate": 0.0,
           "at_least_1_blue_rate": 0.0,
           "total_prize": 0,
@@ -1080,7 +1080,7 @@
           "prize_4_rate": 0.0,
           "prize_5_rate": 0.0,
           "prize_6_rate": 0.0,
-          "score": 0.0278
+          "score": 0.0833
         }
       },
       "weights": {
@@ -1098,7 +1098,7 @@
       "backtest_count": 12,
       "is_repeatable": true,
       "blue_count": 0,
-      "update_time": "2026-12-21 22:30:00",
+      "update_time": "2026-12-22 06:01:58",
       "algorithm_scores": {
         "xgboost": {
           "count": 12,
@@ -1246,15 +1246,15 @@
         },
         "trad_随机机选": {
           "count": 12,
-          "red_hits": 6,
+          "red_hits": 3,
           "red_total": 60,
           "blue_hits": 0,
           "blue_total": 0,
           "full_red": 0,
           "full_blue": 0,
           "full_match": 0,
-          "at_least_1_red": 5,
-          "at_least_2_red": 1,
+          "at_least_1_red": 3,
+          "at_least_2_red": 0,
           "at_least_1_blue": 0,
           "no_prize": 12,
           "prize_1": 0,
@@ -1263,11 +1263,11 @@
           "prize_4": 0,
           "prize_5": 0,
           "prize_6": 0,
-          "red_rate": 0.1,
+          "red_rate": 0.05,
           "blue_rate": 0,
           "full_match_rate": 0.0,
-          "at_least_1_red_rate": 0.4167,
-          "at_least_2_red_rate": 0.0833,
+          "at_least_1_red_rate": 0.25,
+          "at_least_2_red_rate": 0.0,
           "at_least_1_blue_rate": 0.0,
           "total_prize": 0,
           "total_prize_rate": 0.0,
@@ -1278,7 +1278,7 @@
           "prize_4_rate": 0.0,
           "prize_5_rate": 0.0,
           "prize_6_rate": 0.0,
-          "score": 0.1
+          "score": 0.05
         }
       },
       "weights": {

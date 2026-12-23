@@ -4,7 +4,7 @@
     "name": "双色球",
     "target_issue": "26148",
     "based_on_issue": "26147",
-    "predict_time": "2026-12-22 20:48:05",
+    "predict_time": "2026-12-23 05:24:06",
     "status": "pending",
     "actual_reds": [],
     "actual_blues": [],
@@ -6714,7 +6714,7 @@
     "name": "七星彩",
     "target_issue": "26148",
     "based_on_issue": "26147",
-    "predict_time": "2026-12-22 20:48:08",
+    "predict_time": "2026-12-23 05:24:08",
     "status": "pending",
     "actual_reds": [],
     "actual_blues": [],
@@ -6781,7 +6781,7 @@
           2,
           2,
           3,
-          5
+          7
         ],
         "blues": []
       }
@@ -9498,7 +9498,7 @@
     "name": "七乐彩",
     "target_issue": "26148",
     "based_on_issue": "26147",
-    "predict_time": "2026-12-22 20:48:07",
+    "predict_time": "2026-12-23 05:24:07",
     "status": "pending",
     "actual_reds": [],
     "actual_blues": [],
@@ -9681,7 +9681,7 @@
           23
         ],
         "blues": [
-          9
+          11
         ]
       }
     ]
@@ -16531,7 +16531,7 @@
     "name": "排列5",
     "target_issue": "26343",
     "based_on_issue": "26342",
-    "predict_time": "2026-12-22 20:48:08",
+    "predict_time": "2026-12-23 05:24:08",
     "status": "pending",
     "actual_reds": [],
     "actual_blues": [],
@@ -21816,7 +21816,7 @@
     "name": "排列3",
     "target_issue": "26343",
     "based_on_issue": "26342",
-    "predict_time": "2026-12-22 20:48:08",
+    "predict_time": "2026-12-23 05:24:08",
     "status": "pending",
     "actual_reds": [],
     "actual_blues": [],
@@ -26527,7 +26527,7 @@
     "name": "福彩3D",
     "target_issue": "2026343",
     "based_on_issue": "2026342",
-    "predict_time": "2026-12-22 20:48:07",
+    "predict_time": "2026-12-23 05:24:07",
     "status": "pending",
     "actual_reds": [],
     "actual_blues": [],
@@ -31238,7 +31238,7 @@
     "name": "大乐透",
     "target_issue": "26147",
     "based_on_issue": "26146",
-    "predict_time": "2026-12-22 20:48:06",
+    "predict_time": "2026-12-23 05:24:07",
     "status": "pending",
     "actual_reds": [],
     "actual_blues": [],
@@ -31401,9 +31401,9 @@
       {
         "model": "权重融合",
         "reds": [
-          2,
           11,
           19,
+          20,
           24,
           25
         ],

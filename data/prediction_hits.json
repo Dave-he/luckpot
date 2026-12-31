@@ -48543,5 +48543,575 @@
         "full_match": false
       }
     ]
+  },
+  {
+    "lottery": "ssq",
+    "name": "双色球",
+    "predict_for_issue": "26151",
+    "predict_for_date": "2026-12-31",
+    "predicted_after_issue": "26150",
+    "actual_reds": [
+      5,
+      15,
+      16,
+      17,
+      22,
+      31
+    ],
+    "actual_blues": [
+      8
+    ],
+    "is_repeatable": false,
+    "check_time": "2026-12-31 21:18:08",
+    "results": [
+      {
+        "model": "xgboost",
+        "predicted_reds": [
+          4,
+          8,
+          13,
+          18,
+          24,
+          30
+        ],
+        "predicted_blues": [
+          7
+        ],
+        "actual_reds": [
+          5,
+          15,
+          16,
+          17,
+          22,
+          31
+        ],
+        "actual_blues": [
+          8
+        ],
+        "red_hits": 0,
+        "red_total": 6,
+        "blue_hits": 0,
+        "blue_total": 1,
+        "full_red_match": false,
+        "full_blue_match": false,
+        "full_match": false
+      },
+      {
+        "model": "mlp",
+        "predicted_reds": [
+          2,
+          10,
+          24,
+          30,
+          32,
+          33
+        ],
+        "predicted_blues": [
+          16
+        ],
+        "actual_reds": [
+          5,
+          15,
+          16,
+          17,
+          22,
+          31
+        ],
+        "actual_blues": [
+          8
+        ],
+        "red_hits": 0,
+        "red_total": 6,
+        "blue_hits": 0,
+        "blue_total": 1,
+        "full_red_match": false,
+        "full_blue_match": false,
+        "full_match": false
+      },
+      {
+        "model": "trad_热号推荐",
+        "predicted_reds": [
+          2,
+          10,
+          15,
+          22,
+          27,
+          32
+        ],
+        "predicted_blues": [
+          12
+        ],
+        "actual_reds": [
+          5,
+          15,
+          16,
+          17,
+          22,
+          31
+        ],
+        "actual_blues": [
+          8
+        ],
+        "red_hits": 2,
+        "red_total": 6,
+        "blue_hits": 0,
+        "blue_total": 1,
+        "full_red_match": false,
+        "full_blue_match": false,
+        "full_match": false
+      },
+      {
+        "model": "trad_冷号回补",
+        "predicted_reds": [
+          8,
+          12,
+          16,
+          20,
+          26,
+          28
+        ],
+        "predicted_blues": [
+          7
+        ],
+        "actual_reds": [
+          5,
+          15,
+          16,
+          17,
+          22,
+          31
+        ],
+        "actual_blues": [
+          8
+        ],
+        "red_hits": 1,
+        "red_total": 6,
+        "blue_hits": 0,
+        "blue_total": 1,
+        "full_red_match": false,
+        "full_blue_match": false,
+        "full_match": false
+      },
+      {
+        "model": "trad_综合推荐",
+        "predicted_reds": [
+          10,
+          16,
+          22,
+          26,
+          27,
+          30
+        ],
+        "predicted_blues": [
+          12
+        ],
+        "actual_reds": [
+          5,
+          15,
+          16,
+          17,
+          22,
+          31
+        ],
+        "actual_blues": [
+          8
+        ],
+        "red_hits": 2,
+        "red_total": 6,
+        "blue_hits": 0,
+        "blue_total": 1,
+        "full_red_match": false,
+        "full_blue_match": false,
+        "full_match": false
+      },
+      {
+        "model": "trad_随机机选",
+        "predicted_reds": [
+          7,
+          9,
+          18,
+          21,
+          24,
+          28
+        ],
+        "predicted_blues": [
+          3
+        ],
+        "actual_reds": [
+          5,
+          15,
+          16,
+          17,
+          22,
+          31
+        ],
+        "actual_blues": [
+          8
+        ],
+        "red_hits": 0,
+        "red_total": 6,
+        "blue_hits": 0,
+        "blue_total": 1,
+        "full_red_match": false,
+        "full_blue_match": false,
+        "full_match": false
+      },
+      {
+        "model": "weighted_ensemble",
+        "predicted_reds": [
+          4,
+          10,
+          16,
+          22,
+          27,
+          30
+        ],
+        "predicted_blues": [
+          12
+        ],
+        "actual_reds": [
+          5,
+          15,
+          16,
+          17,
+          22,
+          31
+        ],
+        "actual_blues": [
+          8
+        ],
+        "red_hits": 2,
+        "red_total": 6,
+        "blue_hits": 0,
+        "blue_total": 1,
+        "full_red_match": false,
+        "full_blue_match": false,
+        "full_match": false
+      }
+    ]
+  },
+  {
+    "lottery": "pls",
+    "name": "排列3",
+    "predict_for_issue": "26351",
+    "predict_for_date": "2026-12-31",
+    "predicted_after_issue": "26350",
+    "actual_reds": [
+      4,
+      2,
+      8
+    ],
+    "actual_blues": [],
+    "is_repeatable": true,
+    "check_time": "2026-12-31 21:18:08",
+    "results": [
+      {
+        "model": "xgboost",
+        "predicted_reds": [
+          6,
+          5,
+          4
+        ],
+        "predicted_blues": [],
+        "actual_reds": [
+          4,
+          2,
+          8
+        ],
+        "actual_blues": [],
+        "red_hits": 0,
+        "red_total": 3,
+        "blue_hits": 0,
+        "blue_total": 0,
+        "full_red_match": false,
+        "full_blue_match": true,
+        "full_match": false
+      },
+      {
+        "model": "trad_热号推荐",
+        "predicted_reds": [
+          5,
+          5,
+          5
+        ],
+        "predicted_blues": [],
+        "actual_reds": [
+          4,
+          2,
+          8
+        ],
+        "actual_blues": [],
+        "red_hits": 0,
+        "red_total": 3,
+        "blue_hits": 0,
+        "blue_total": 0,
+        "full_red_match": false,
+        "full_blue_match": true,
+        "full_match": false
+      },
+      {
+        "model": "trad_冷号回补",
+        "predicted_reds": [
+          4,
+          1,
+          6
+        ],
+        "predicted_blues": [],
+        "actual_reds": [
+          4,
+          2,
+          8
+        ],
+        "actual_blues": [],
+        "red_hits": 1,
+        "red_total": 3,
+        "blue_hits": 0,
+        "blue_total": 0,
+        "full_red_match": false,
+        "full_blue_match": true,
+        "full_match": false
+      },
+      {
+        "model": "trad_综合推荐",
+        "predicted_reds": [
+          5,
+          5,
+          5
+        ],
+        "predicted_blues": [],
+        "actual_reds": [
+          4,
+          2,
+          8
+        ],
+        "actual_blues": [],
+        "red_hits": 0,
+        "red_total": 3,
+        "blue_hits": 0,
+        "blue_total": 0,
+        "full_red_match": false,
+        "full_blue_match": true,
+        "full_match": false
+      },
+      {
+        "model": "trad_随机机选",
+        "predicted_reds": [
+          0,
+          4,
+          8
+        ],
+        "predicted_blues": [],
+        "actual_reds": [
+          4,
+          2,
+          8
+        ],
+        "actual_blues": [],
+        "red_hits": 1,
+        "red_total": 3,
+        "blue_hits": 0,
+        "blue_total": 0,
+        "full_red_match": false,
+        "full_blue_match": true,
+        "full_match": false
+      },
+      {
+        "model": "weighted_ensemble",
+        "predicted_reds": [
+          5,
+          5,
+          5
+        ],
+        "predicted_blues": [],
+        "actual_reds": [
+          4,
+          2,
+          8
+        ],
+        "actual_blues": [],
+        "red_hits": 0,
+        "red_total": 3,
+        "blue_hits": 0,
+        "blue_total": 0,
+        "full_red_match": false,
+        "full_blue_match": true,
+        "full_match": false
+      }
+    ]
+  },
+  {
+    "lottery": "plw",
+    "name": "排列5",
+    "predict_for_issue": "26351",
+    "predict_for_date": "2026-12-31",
+    "predicted_after_issue": "26350",
+    "actual_reds": [
+      4,
+      2,
+      8,
+      8,
+      6
+    ],
+    "actual_blues": [],
+    "is_repeatable": true,
+    "check_time": "2026-12-31 21:18:09",
+    "results": [
+      {
+        "model": "xgboost",
+        "predicted_reds": [
+          5,
+          6,
+          5,
+          4,
+          5
+        ],
+        "predicted_blues": [],
+        "actual_reds": [
+          4,
+          2,
+          8,
+          8,
+          6
+        ],
+        "actual_blues": [],
+        "red_hits": 0,
+        "red_total": 5,
+        "blue_hits": 0,
+        "blue_total": 0,
+        "full_red_match": false,
+        "full_blue_match": true,
+        "full_match": false
+      },
+      {
+        "model": "trad_热号推荐",
+        "predicted_reds": [
+          5,
+          5,
+          5,
+          1,
+          4
+        ],
+        "predicted_blues": [],
+        "actual_reds": [
+          4,
+          2,
+          8,
+          8,
+          6
+        ],
+        "actual_blues": [],
+        "red_hits": 0,
+        "red_total": 5,
+        "blue_hits": 0,
+        "blue_total": 0,
+        "full_red_match": false,
+        "full_blue_match": true,
+        "full_match": false
+      },
+      {
+        "model": "trad_冷号回补",
+        "predicted_reds": [
+          4,
+          1,
+          6,
+          2,
+          6
+        ],
+        "predicted_blues": [],
+        "actual_reds": [
+          4,
+          2,
+          8,
+          8,
+          6
+        ],
+        "actual_blues": [],
+        "red_hits": 2,
+        "red_total": 5,
+        "blue_hits": 0,
+        "blue_total": 0,
+        "full_red_match": false,
+        "full_blue_match": true,
+        "full_match": false
+      },
+      {
+        "model": "trad_综合推荐",
+        "predicted_reds": [
+          5,
+          5,
+          5,
+          1,
+          4
+        ],
+        "predicted_blues": [],
+        "actual_reds": [
+          4,
+          2,
+          8,
+          8,
+          6
+        ],
+        "actual_blues": [],
+        "red_hits": 0,
+        "red_total": 5,
+        "blue_hits": 0,
+        "blue_total": 0,
+        "full_red_match": false,
+        "full_blue_match": true,
+        "full_match": false
+      },
+      {
+        "model": "trad_随机机选",
+        "predicted_reds": [
+          4,
+          3,
+          3,
+          5,
+          4
+        ],
+        "predicted_blues": [],
+        "actual_reds": [
+          4,
+          2,
+          8,
+          8,
+          6
+        ],
+        "actual_blues": [],
+        "red_hits": 1,
+        "red_total": 5,
+        "blue_hits": 0,
+        "blue_total": 0,
+        "full_red_match": false,
+        "full_blue_match": true,
+        "full_match": false
+      },
+      {
+        "model": "weighted_ensemble",
+        "predicted_reds": [
+          5,
+          5,
+          5,
+          1,
+          4
+        ],
+        "predicted_blues": [],
+        "actual_reds": [
+          4,
+          2,
+          8,
+          8,
+          6
+        ],
+        "actual_blues": [],
+        "red_hits": 0,
+        "red_total": 5,
+        "blue_hits": 0,
+        "blue_total": 0,
+        "full_red_match": false,
+        "full_blue_match": true,
+        "full_match": false
+      }
+    ]
   }
 ]
